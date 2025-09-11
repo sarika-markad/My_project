@@ -1,0 +1,88 @@
+/* Fonts */
+body {
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  background-color: #F3F4F6;
+  color: #333;
+}
+
+h1, h2, h3 {
+  font-family: 'Montserrat', sans-serif;
+  color: #1E3A8A;
+}
+
+/* Sticky Navbar */
+.navbar {
+  position: sticky;
+  top: 0;
+  background-color: #1E3A8A;
+  padding: 1rem;
+  z-index: 1000;
+}
+.navbar ul{
+    list-style: none;
+    display:flex;
+    justify-content: center;
+    gap: 2rem;
+    margin: 0;
+    padding: 0;
+}
+.navbar a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+.navbar a:hover{
+    text-decoration:underline;
+}
+/*Header*/
+header{
+    text-align:center;
+    padding:2rem;
+    background-color:white;
+}
+.profile-pic{
+    width:50px;
+    height:120;
+    border-radius:50%;
+    object-fit:cover;
+
+}
+.short-bio{
+    max-width:600px;
+    margin:1rem auto;
+    font-style:italic;
+}
+/*Section*/
+section{
+    padding:2rem;
+    margin:1rem auto;
+    max-width:800px;
+    background-color:white;
+    border-radius:8px;
+    box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+.skills-grid{
+    display:flex;
+    flex-wrap:wrap;
+    gap:1rem;
+}
+.skills-grid span{
+    background-color: #1E3A8A;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+
+}
+.edu-entry
+{
+    margin-bottom:1rem;
+}
+a{
+     color: #1E3A8A;
+  text-decoration: none;
+}
+align-self: hover;
+{
+    text-decoration:underline;
+}
